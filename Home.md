@@ -7,3 +7,9 @@ The acoustic locator can be used in teleconferencing settings, where more than o
 ![tablepc](https://user-images.githubusercontent.com/45922282/56137082-b81dac00-5f9c-11e9-8559-82c04bebfaf5.jpg)
 
                          Figure 1
+
+A similar case occurs in conferences when people from the audience wish to intervene or ask a question. If the conference is video recorded or streamed, it is necessary to move the camera so that it points to the person speaking. This operation can be achieved automatically with the help of the acoustic locator. In some cases the chairs in the conference room are not placed on the same level, as shown in figure 2. Therefore, the acoustic locator must also be able to detect the vertical direction of the audio source and the positioning mechanism must be able to provide both horizontal and vertical rotation movements.  
+
+![theater](https://user-images.githubusercontent.com/45922282/56137264-19457f80-5f9d-11e9-9bad-949ed61c656d.jpg)
+
+                        Figure 2
