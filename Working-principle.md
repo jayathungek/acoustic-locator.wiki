@@ -18,7 +18,7 @@ Figure 4 shows the case where the sound source has moved to the right. In this c
                            
 However, for the current implementation of the acoustic locator, the direction (offset) of the position of the sound source is calculated using the equation derived in the Master Thesis report [Direction of arrival estimation – A two microphones approach](http://www.diva-portal.org/smash/get/diva2:830430/FULLTEXT01.pdf?fbclid=IwAR35Mnx53wnRBK2E7kFA8vvkROHdrnJgDDNvz-fwh36mWv_Z4rtGIL9IEII). The approach presented by this paper uses a hyperbolic graph to calculate an angular offset. When sound arrives at two microphones at slightly different times, this time delay can be used to calculate the extra length the sound wave has to travel to the further microphone. It turns out that the length resulting from all possible time delays can be used to plot a hyperbolic curve that is unique to that length, given by:
 
-![Offset1](Media/hyperbola.gif)
+![Offset1](https://github.com/jayathungek/acoustic-locator/blob/master/Media/hyperbola.gif)
 
 where l is the extra length traveled by the sound, x_mic is the fixed x-coordinate of the closer microphone relative to the normal line, and x is an arbitrary value greater than x_mic/2. The linear part of the hyperbola represents all the possible sound source locations for a particular l: 
 
