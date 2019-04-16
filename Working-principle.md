@@ -22,14 +22,14 @@ However, for the current implementation of the acoustic locator, the direction (
 
 where l is the extra length traveled by the sound, x_mic is the fixed x-coordinate of the closer microphone relative to the normal line, and x is an arbitrary value greater than x_mic/2. The linear part of the hyperbola represents all the possible sound source locations for a particular l: 
 
-![Offset1](Media/possiblelocs.png)
+![Offset1](https://github.com/jayathungek/acoustic-locator/blob/master/Media/possiblelocs.png)
 
 By calculating the value of the hyperbola function at two different x locations, it is possible to calculate the gradient of the linear part of the hyperbola, and therefore the angle alpha' shown above.
 
-![Offset1](Media/arctan.gif)
+![Offset1](https://github.com/jayathungek/acoustic-locator/blob/master/Media/arctan.gif)
 
 To calculate the offset from the normal line, i.e. straight ahead, which is what we're after, simply do:
 
-![Offset1](Media/alpha.gif)
+![Offset1](https://github.com/jayathungek/acoustic-locator/blob/master/Media/alpha.gif)
 
 Of course, if the time delay is negative, this simply means that the sound reached the other mic first and we just need to reverse the sign of alpha.
